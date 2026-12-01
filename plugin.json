@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "prodhub",
-  "version": "0.9.0",
-  "description": "Plan, provision, monitor, and manage governed Kubernetes Preview Spaces and capacity through ProdHub.",
+  "version": "0.9.1",
+  "description": "Plan, provision, monitor, and manage governed Kubernetes Preview Spaces, capacity, and credit allocation through ProdHub.",
   "author": {
     "name": "SwaDeshiTech",
     "url": "https://prodhub.in"
@@ -21,7 +21,7 @@
       "interface": {
         "displayName": "ProdHub",
         "shortDescription": "Deploy apps to Preview Spaces",
-        "longDescription": "Connect ChatGPT to your ProdHub account to discover applications and delivery profiles, prepare governed deployment plans, create expiring Kubernetes Preview Spaces after approval, manage role-visible pipeline-template mappings to Kubernetes cluster groups, monitor build and deployment pipelines, and diagnose failures. ProdHub respects the connected user's roles and resource access. It cannot deploy unpushed local changes, expose Cloud Resources inventory through MCP, or reveal provider credentials.",
+        "longDescription": "Connect ChatGPT to your ProdHub account to discover applications and delivery profiles, prepare governed deployment plans, create expiring Kubernetes Preview Spaces after approval, manage role-visible pipeline-template mappings to Kubernetes cluster groups, allocate resource credits within authorized pools, monitor build and deployment pipelines, and diagnose failures. ProdHub respects the connected user's roles and resource access. It cannot deploy unpushed local changes, expose Cloud Resources inventory through MCP, or reveal provider credentials.",
         "developerName": "SwaDeshiTech",
         "category": "Developer Tools",
         "capabilities": [
